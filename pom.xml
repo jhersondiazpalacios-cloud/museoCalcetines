@@ -6,7 +6,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>dam</groupId>
-    <artifactId>museoCalcetines</artifactId>
+    <!-- Nombre exacto que pide el Ejercicio 1.1 del enunciado -->
+    <artifactId>museo-calcetines</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>

@@ -11,7 +11,7 @@ public class Calcetin {
     @Id @GeneratedValue
     private long id;
     private String color;
-    private String talla;
+    private int talla;
     private String material;
     private LocalDate fechaDonacion;
 
@@ -30,7 +30,7 @@ public class Calcetin {
     protected Calcetin() {
     }
 
-    public Calcetin(String color, String talla, String material) {
+    public Calcetin(String color, int talla, String material) {
         this.color = color;
         this.talla = talla;
         this.material = material;
@@ -45,7 +45,7 @@ public class Calcetin {
         return id;
     }
 
-    public String getTalla() {
+    public int getTalla() {
         return talla;
     }
 

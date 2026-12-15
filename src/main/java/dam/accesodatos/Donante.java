@@ -11,19 +11,19 @@ public class Donante {
     private long id;
 
     private String nombre;
-    private String correoElectronico;
+    private String email;
     @Embedded
     private Direccion direccion;
 
-    @OneToMany(mappedBy = "donante")
+    @OneToMany(mappedBy = "donante", cascade = CascadeType.PERSIST)
     private List<Calcetin> calcetines=new ArrayList<>();
 
 
     protected Donante(){}
 
-    public Donante(String nombre, String correoElectronico, Direccion direccion) {
+    public Donante(String nombre, String email, Direccion direccion) {
         this.nombre = nombre;
-        this.correoElectronico = correoElectronico;
+        this.email = email;
         this.direccion = direccion;
 
 
@@ -37,8 +37,8 @@ public class Donante {
         return nombre;
     }
 
-    public String getCorreoElectronico() {
-        return correoElectronico;
+    public String getEmail() {
+        return email;
     }
 
     public Direccion getDireccion() {
